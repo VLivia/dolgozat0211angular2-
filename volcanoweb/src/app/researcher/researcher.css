@@ -1,0 +1,74 @@
+h1 {
+	margin: 16px 0;
+}
+
+.create-form {
+	background: #eef3f2;
+	border: 1px solid #d5dfdd;
+	border-radius: 8px;
+	padding: 16px;
+	margin-bottom: 20px;
+}
+
+.create-form h2 {
+	margin: 0 0 12px;
+	font-size: 20px;
+}
+
+.form-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 10px;
+	margin-bottom: 12px;
+}
+
+label {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-weight: 600;
+}
+
+input {
+	border: 1px solid #aebfbc;
+	border-radius: 6px;
+	padding: 8px;
+}
+
+button {
+	border: 0;
+	border-radius: 6px;
+	padding: 9px 14px;
+	background: #2f6f63;
+	color: #fff;
+	cursor: pointer;
+}
+
+button:hover {
+	background: #25594f;
+}
+
+.researcher-table {
+	width: 100%;
+	border-collapse: collapse;
+	background: #bfd1cc;
+}
+
+.researcher-table th,
+.researcher-table td {
+	border-bottom: 1px solid #a6bab5;
+	text-align: left;
+	padding: 10px;
+	vertical-align: top;
+}
+
+.researcher-table th {
+	font-size: 29px;
+	font-size: 1rem;
+	background: #b6c9c4;
+}
+
+.error {
+	color: #a40000;
+	font-weight: 600;
+}
